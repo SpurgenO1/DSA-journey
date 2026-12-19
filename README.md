@@ -29,8 +29,17 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/SpurgenO1/DSA-journey/tree/main/0001-two-sum/) | Easy |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SpurgenO1/DSA-journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/SpurgenO1/DSA-journey/tree/main/0001-two-sum/) | Easy |
+## Two Pointers
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SpurgenO1/DSA-journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+## String
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/SpurgenO1/DSA-journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 <!---LeetCode Topics End-->
