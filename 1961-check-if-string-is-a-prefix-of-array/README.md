@@ -31,3 +31,11 @@ It is impossible to make s using a prefix of arr.</pre>
 	<li><code>1 &lt;= s.length &lt;= 1000</code></li>
 	<li><code>words[i]</code> and <code>s</code> consist of only lowercase English letters.</li>
 </ul>
+
+<!-- LeetoGit approaches start -->
+## My approaches
+
+| Approach | Solution | Language | Added |
+| --- | --- | --- | --- |
+| Brute force 2ms one | [1961-check-if-string-is-a-prefix-of-array-brute-force-2ms-one.java](1961-check-if-string-is-a-prefix-of-array-brute-force-2ms-one.java) | Java | 2026-12-19 |
+<!-- LeetoGit approaches end -->
