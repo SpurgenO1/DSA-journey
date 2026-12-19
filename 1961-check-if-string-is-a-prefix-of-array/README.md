@@ -38,4 +38,5 @@ It is impossible to make s using a prefix of arr.</pre>
 | Approach | Solution | Language | Added |
 | --- | --- | --- | --- |
 | Brute force 2ms one | [1961-check-if-string-is-a-prefix-of-array-brute-force-2ms-one.java](1961-check-if-string-is-a-prefix-of-array-brute-force-2ms-one.java) | Java | 2026-12-19 |
+| Optimal | [1961-check-if-string-is-a-prefix-of-array-optimal.java](1961-check-if-string-is-a-prefix-of-array-optimal.java) | Java | 2026-12-19 |
 <!-- LeetoGit approaches end -->
