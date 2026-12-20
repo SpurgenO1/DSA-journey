@@ -4,6 +4,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/SpurgenO1/DSA-journey/tree/main/0070-climbing-stairs/) | Easy |
 | [0397-integer-replacement](https://github.com/SpurgenO1/DSA-journey/tree/main/0397-integer-replacement/) | Medium |
 ## Greedy
 | Problem Name | Difficulty |
@@ -16,11 +17,13 @@
 ## Memoization
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0070-climbing-stairs](https://github.com/SpurgenO1/DSA-journey/tree/main/0070-climbing-stairs/) | Easy |
 | [0397-integer-replacement](https://github.com/SpurgenO1/DSA-journey/tree/main/0397-integer-replacement/) | Medium |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/SpurgenO1/DSA-journey/tree/main/0050-powx-n/) | Medium |
+| [0070-climbing-stairs](https://github.com/SpurgenO1/DSA-journey/tree/main/0070-climbing-stairs/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
