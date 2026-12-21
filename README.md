@@ -13,6 +13,7 @@
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/SpurgenO1/DSA-journey/tree/main/0268-missing-number/) | Easy |
 | [0397-integer-replacement](https://github.com/SpurgenO1/DSA-journey/tree/main/0397-integer-replacement/) | Medium |
 ## Memoization
 | Problem Name | Difficulty |
@@ -24,6 +25,7 @@
 | ------- | ------- |
 | [0050-powx-n](https://github.com/SpurgenO1/DSA-journey/tree/main/0050-powx-n/) | Medium |
 | [0070-climbing-stairs](https://github.com/SpurgenO1/DSA-journey/tree/main/0070-climbing-stairs/) | Easy |
+| [0268-missing-number](https://github.com/SpurgenO1/DSA-journey/tree/main/0268-missing-number/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -32,11 +34,13 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/SpurgenO1/DSA-journey/tree/main/0001-two-sum/) | Easy |
+| [0268-missing-number](https://github.com/SpurgenO1/DSA-journey/tree/main/0268-missing-number/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SpurgenO1/DSA-journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/SpurgenO1/DSA-journey/tree/main/0001-two-sum/) | Easy |
+| [0268-missing-number](https://github.com/SpurgenO1/DSA-journey/tree/main/0268-missing-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -45,4 +49,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SpurgenO1/DSA-journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/SpurgenO1/DSA-journey/tree/main/0268-missing-number/) | Easy |
+## Sorting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/SpurgenO1/DSA-journey/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
