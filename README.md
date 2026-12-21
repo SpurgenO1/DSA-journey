@@ -26,6 +26,7 @@
 | [0050-powx-n](https://github.com/SpurgenO1/DSA-journey/tree/main/0050-powx-n/) | Medium |
 | [0070-climbing-stairs](https://github.com/SpurgenO1/DSA-journey/tree/main/0070-climbing-stairs/) | Easy |
 | [0268-missing-number](https://github.com/SpurgenO1/DSA-journey/tree/main/0268-missing-number/) | Easy |
+| [0292-nim-game](https://github.com/SpurgenO1/DSA-journey/tree/main/0292-nim-game/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -57,4 +58,24 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0268-missing-number](https://github.com/SpurgenO1/DSA-journey/tree/main/0268-missing-number/) | Easy |
+## Brainteaser
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/SpurgenO1/DSA-journey/tree/main/0292-nim-game/) | Easy |
+## Minimax
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/SpurgenO1/DSA-journey/tree/main/0292-nim-game/) | Easy |
+## Game Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/SpurgenO1/DSA-journey/tree/main/0292-nim-game/) | Easy |
+## Nim Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/SpurgenO1/DSA-journey/tree/main/0292-nim-game/) | Easy |
+## Impartial Game
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0292-nim-game](https://github.com/SpurgenO1/DSA-journey/tree/main/0292-nim-game/) | Easy |
 <!---LeetCode Topics End-->
