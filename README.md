@@ -27,10 +27,12 @@
 | [0070-climbing-stairs](https://github.com/SpurgenO1/DSA-journey/tree/main/0070-climbing-stairs/) | Easy |
 | [0268-missing-number](https://github.com/SpurgenO1/DSA-journey/tree/main/0268-missing-number/) | Easy |
 | [0292-nim-game](https://github.com/SpurgenO1/DSA-journey/tree/main/0292-nim-game/) | Easy |
+| [0326-power-of-three](https://github.com/SpurgenO1/DSA-journey/tree/main/0326-power-of-three/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/SpurgenO1/DSA-journey/tree/main/0050-powx-n/) | Medium |
+| [0326-power-of-three](https://github.com/SpurgenO1/DSA-journey/tree/main/0326-power-of-three/) | Easy |
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
