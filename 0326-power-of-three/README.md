@@ -36,3 +36,11 @@
 
 <p>&nbsp;</p>
 <strong>Follow up:</strong> Could you solve it without loops/recursion?
+
+<!-- LeetoGit approaches start -->
+## My approaches
+
+| Approach | Solution | Language | Added |
+| --- | --- | --- | --- |
+| Better | [0326-power-of-three-better.java](0326-power-of-three-better.java) | Java | 2026-12-23 |
+<!-- LeetoGit approaches end -->
