@@ -4,6 +4,7 @@
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0053-maximum-subarray](https://github.com/SpurgenO1/DSA-journey/tree/main/0053-maximum-subarray/) | Medium |
 | [0070-climbing-stairs](https://github.com/SpurgenO1/DSA-journey/tree/main/0070-climbing-stairs/) | Easy |
 | [0397-integer-replacement](https://github.com/SpurgenO1/DSA-journey/tree/main/0397-integer-replacement/) | Medium |
 ## Greedy
@@ -38,6 +39,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0001-two-sum](https://github.com/SpurgenO1/DSA-journey/tree/main/0001-two-sum/) | Easy |
+| [0053-maximum-subarray](https://github.com/SpurgenO1/DSA-journey/tree/main/0053-maximum-subarray/) | Medium |
 | [0268-missing-number](https://github.com/SpurgenO1/DSA-journey/tree/main/0268-missing-number/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SpurgenO1/DSA-journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Hash Table
@@ -81,4 +83,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/SpurgenO1/DSA-journey/tree/main/0292-nim-game/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0053-maximum-subarray](https://github.com/SpurgenO1/DSA-journey/tree/main/0053-maximum-subarray/) | Medium |
 <!---LeetCode Topics End-->
