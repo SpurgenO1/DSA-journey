@@ -30,6 +30,7 @@
 | [0268-missing-number](https://github.com/SpurgenO1/DSA-journey/tree/main/0268-missing-number/) | Easy |
 | [0292-nim-game](https://github.com/SpurgenO1/DSA-journey/tree/main/0292-nim-game/) | Easy |
 | [0326-power-of-three](https://github.com/SpurgenO1/DSA-journey/tree/main/0326-power-of-three/) | Easy |
+| [0728-self-dividing-numbers](https://github.com/SpurgenO1/DSA-journey/tree/main/0728-self-dividing-numbers/) | Easy |
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
