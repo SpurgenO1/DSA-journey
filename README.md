@@ -41,6 +41,7 @@
 | [0001-two-sum](https://github.com/SpurgenO1/DSA-journey/tree/main/0001-two-sum/) | Easy |
 | [0053-maximum-subarray](https://github.com/SpurgenO1/DSA-journey/tree/main/0053-maximum-subarray/) | Medium |
 | [0268-missing-number](https://github.com/SpurgenO1/DSA-journey/tree/main/0268-missing-number/) | Easy |
+| [0724-find-pivot-index](https://github.com/SpurgenO1/DSA-journey/tree/main/0724-find-pivot-index/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SpurgenO1/DSA-journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -87,4 +88,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/SpurgenO1/DSA-journey/tree/main/0053-maximum-subarray/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0724-find-pivot-index](https://github.com/SpurgenO1/DSA-journey/tree/main/0724-find-pivot-index/) | Easy |
 <!---LeetCode Topics End-->
