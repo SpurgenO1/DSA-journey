@@ -35,6 +35,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0050-powx-n](https://github.com/SpurgenO1/DSA-journey/tree/main/0050-powx-n/) | Medium |
+| [0203-remove-linked-list-elements](https://github.com/SpurgenO1/DSA-journey/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0326-power-of-three](https://github.com/SpurgenO1/DSA-journey/tree/main/0326-power-of-three/) | Easy |
 ## Array
 | Problem Name | Difficulty |
@@ -98,4 +99,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1572-matrix-diagonal-sum](https://github.com/SpurgenO1/DSA-journey/tree/main/1572-matrix-diagonal-sum/) | Easy |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0203-remove-linked-list-elements](https://github.com/SpurgenO1/DSA-journey/tree/main/0203-remove-linked-list-elements/) | Easy |
 <!---LeetCode Topics End-->
