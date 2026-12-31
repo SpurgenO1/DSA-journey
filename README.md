@@ -102,5 +102,6 @@
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0083-remove-duplicates-from-sorted-list](https://github.com/SpurgenO1/DSA-journey/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/SpurgenO1/DSA-journey/tree/main/0203-remove-linked-list-elements/) | Easy |
 <!---LeetCode Topics End-->
