@@ -54,6 +54,7 @@
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0876-middle-of-the-linked-list](https://github.com/SpurgenO1/DSA-journey/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/SpurgenO1/DSA-journey/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -105,4 +106,5 @@
 | [0083-remove-duplicates-from-sorted-list](https://github.com/SpurgenO1/DSA-journey/tree/main/0083-remove-duplicates-from-sorted-list/) | Easy |
 | [0203-remove-linked-list-elements](https://github.com/SpurgenO1/DSA-journey/tree/main/0203-remove-linked-list-elements/) | Easy |
 | [0237-delete-node-in-a-linked-list](https://github.com/SpurgenO1/DSA-journey/tree/main/0237-delete-node-in-a-linked-list/) | Medium |
+| [0876-middle-of-the-linked-list](https://github.com/SpurgenO1/DSA-journey/tree/main/0876-middle-of-the-linked-list/) | Easy |
 <!---LeetCode Topics End-->
